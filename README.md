@@ -1,483 +1,392 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:302b63,100:24243e&height=230&section=header&text=Aman%20Sharma&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20AI-Assisted%20Product%20Builder%20%7C%20Founder&descAlignY=60&descSize=19&descColor=a78bfa&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Aman%20Sharma&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Machine%20Learning&descAlignY=60&descSize=18&descColor=c4b5fd&animation=fadeIn" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=22\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=900\&lines=Building+Real-World+AI+%26+Data+Projects+%F0%9F%9A%80;Founder+%40+DairyWalla+%7C+Live+Product+Builder+%F0%9F%A5%9B;Founder+%40+NextGen+Data+Minds+%7C+400%2B+Members+%F0%9F%8C%90;Learning+Generative+AI%2C+LangChain+%26+RAG+%F0%9F%A4%96;Kaggle+2X+Expert+%7C+Hackathon+Runner-Up+%F0%9F%8F%86)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+Intelligent+AI+Applications;Developing+LLM+Powered+Solutions;Exploring+LangChain+%26+LangGraph;Building+Real-World+AI+Products;Turning+Ideas+Into+Working+Applications" alt="Typing SVG" />
+</a>
 
-<br/>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-6d28d9?style=for-the-badge\&logo=google-chrome\&logoColor=white\&labelColor=111827)](https://portfolio-aman-sharma.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=111827)](https://www.linkedin.com/in/aman-sharma-tech)
-[![Kaggle](https://img.shields.io/badge/Kaggle-2X_Expert-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white\&labelColor=111827)](https://www.kaggle.com/aman2626786)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-ffffff?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=111827)](https://github.com/aman2626786)
-[![Email](https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=111827)](mailto:aman2626786@gmail.com)
+<a href="https://portfolio-aman-sharma.web.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/aman-sharma-tech">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:aman2626786@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=aman2626786&label=Profile%20Views&color=7c3aed&style=flat-square)
-![GitHub Stars](https://img.shields.io/github/stars/aman2626786?label=Stars&style=flat-square&color=a78bfa)
+<img src="https://komarev.com/ghpvc/?username=aman2626786&label=PROFILE+VIEWS&color=7c3aed&style=flat-square" />
+<img src="https://img.shields.io/github/followers/aman2626786?label=Followers&style=flat-square&color=a78bfa" />
+
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
+
+I'm **Aman Sharma**, an Electronics & Communication Engineering undergraduate focused on **AI Engineering, Generative AI, and Machine Learning**.
+
+I enjoy designing and developing practical applications that combine AI models, intelligent workflows, backend systems, and modern frontend technologies.
+
+My work involves building LLM-powered applications, conversational AI systems, automation solutions, and full-stack products that solve real-world problems.
 
 ```python
 class AmanSharma:
+
     name = "Aman Sharma"
-    location = "Jaipur, Rajasthan, India 🇮🇳"
-    education = "B.Tech in Electronics & Communication Engineering"
-    
-    identity = [
-        "Aspiring Data Scientist",
-        "AI Engineer in Progress",
-        "AI-Assisted Product Builder",
-        "Founder of DairyWalla",
-        "Founder & Community Lead of NextGen Data Minds"
+    location = "Jaipur, Rajasthan, India"
+    education = "B.Tech - Electronics & Communication Engineering"
+    graduation = "2027"
+
+    professional_focus = [
+        "AI Engineering",
+        "Generative AI",
+        "Machine Learning",
+        "LLM Applications",
+        "Intelligent Automation"
     ]
-    
-    current_focus = [
-        "Data Science & Machine Learning revision",
-        "Generative AI, LangChain & RAG learning",
-        "Real-world AI and data-driven project building",
-        "DSA and interview preparation",
-        "Startup and community growth"
+
+    technical_interests = [
+        "LangChain",
+        "LangGraph",
+        "Retrieval Augmented Generation",
+        "AI Agents",
+        "Full-Stack AI Applications"
     ]
-    
-    building_now = [
-        "DairyWalla — Live dairy distributor ordering platform",
-        "NextGen Data Minds — 400+ member student-led tech community",
-        "Nothing to Startup — Startup building content series",
-        "Portfolio-level AI, ML, and data projects"
+
+    currently_building = [
+        "AI-powered applications",
+        "Intelligent automation systems",
+        "Real-world software products"
     ]
-    
-    mindset = "Learn deeply. Build practically. Execute fast. Improve continuously."
+
+    goal = "Build practical AI systems that solve real problems."
 ```
 
-I am **Aman Sharma**, an aspiring **Data Scientist and AI Engineer** who believes in learning by building real-world projects.
+---
 
-My focus is not limited to watching tutorials or collecting certificates. I try to convert ideas into working products, test them, improve them, and build proof through execution.
+## Professional Experience
 
-I am currently strengthening my foundation in **Machine Learning, Deep Learning, Data Science, Generative AI, LangChain, RAG systems, and DSA**, while also building real products and leading a student tech community.
+### AI & Full Stack Engineer — Growth India
+**August 2026 – Present**
+
+- Working on web applications and business-oriented software solutions.
+- Contributing to frontend and backend development.
+- Exploring AI integration into practical business workflows.
+- Working with modern development tools and technologies.
+
+### Data Science Intern — DMV CoreTech
+**December 2025 – March 2026 | Remote**
+
+- Worked in the Data Science domain.
+- Gained practical exposure to Python-based data workflows.
+- Worked with data analysis and machine learning concepts.
 
 ---
 
-## ⚡ Core Strengths
+## Technical Skills
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="20%">
-<h3>🧠</h3>
-<b>Critical Thinking</b>
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,c,sql" />
+
+### AI, Generative AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+
 <br/>
-<sub>Understanding the real problem before building the solution</sub>
-</td>
-<td align="center" width="20%">
-<h3>👑</h3>
-<b>Leadership</b>
-<br/>
-<sub>Leading teams, projects, and community initiatives</sub>
-</td>
-<td align="center" width="20%">
-<h3>⚡</h3>
-<b>Execution</b>
-<br/>
-<sub>Building fast, testing fast, improving fast</sub>
-</td>
-<td align="center" width="20%">
-<h3>💡</h3>
-<b>Creative Thinking</b>
-<br/>
-<sub>Converting raw ideas into practical products</sub>
-</td>
-<td align="center" width="20%">
-<h3>🛠️</h3>
-<b>Builder Mindset</b>
-<br/>
-<sub>Real-world proof over theory alone</sub>
-</td>
-</tr>
-</table>
 
-</div>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-202020?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-6366F1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 
-These skills are not just resume keywords for me. I developed them by:
+### Data Science & Analytics
 
-* Building **DairyWalla** as a founder
-* Growing **NextGen Data Minds** into a **400+ member** student tech community
-* Leading and participating with teams in **8+ hackathons**
-* Building practical projects in AI, ML, Data Science, automation, and web apps
+<img src="https://skillicons.dev/icons?i=numpy,pandas" />
 
----
+<img src="https://img.shields.io/badge/EDA-217346?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Preprocessing-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Visualization-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 
-## 🤖 AI-Assisted Product Building
+### Web & Backend Development
 
-I use AI tools and agents to speed up product development, debugging, workflow creation, and implementation.
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,fastapi,nodejs" />
 
-I can use AI-assisted workflows to build:
+### Databases & Cloud
 
-* Websites and web apps
-* MVPs and product prototypes
-* Dashboards and analytics tools
-* Automation workflows
-* Connected systems
-* AI-assisted features
-* Data-driven applications
-* Business workflow solutions
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite,firebase" />
 
-<div align="center">
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
 
-![Gemini](https://img.shields.io/badge/Gemini-AI_Assistant-8E75B2?style=for-the-badge\&logo=google-gemini\&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-AI_Code_Editor-000000?style=for-the-badge)
-![Kiro](https://img.shields.io/badge/Kiro-AI_Development-6d28d9?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)
+### Tools & Platforms
 
-</div>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-**DairyWalla** is one of my real proofs of execution, where I converted a business problem into a live digital product using product thinking, AI-assisted development, and rapid implementation.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-### Programming & Data
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-
-### Data Science & Machine Learning
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4B8BBE?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)
-
-### AI, GenAI & Automation
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Learning-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-Text_ML-8B5CF6?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-Learning-FF6B6B?style=for-the-badge\&logo=openai\&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-Learning-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-Learning-7C3AED?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)
-
-### Development & Deployment
-
-![Streamlit](https://img.shields.io/badge/Streamlit-App_Development-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Version_Control-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-Notebook-F9AB00?style=for-the-badge\&logo=google-colab\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-Web_Scraping-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 
 </div>
 
 ---
 
-## 💼 Startups & Ventures
+## Featured Projects
+
+<div align="center">
+
+### 01. SmartMail AI
+
+<img src="https://img.shields.io/badge/Generative%20AI-Application-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Full%20Stack-Project-2563EB?style=for-the-badge" />
+
+</div>
+
+An AI-powered email productivity and automation platform designed to simplify email composition, management, and recipient workflows.
+
+**Key Features:**
+- AI-assisted email generation and subject creation.
+- Email rewriting and tone transformation.
+- Gmail and Outlook integration workflows.
+- Multiple email account management.
+- Attachment management.
+- Email history and tracking.
+- Spreadsheet-based recipient management and personalized sending workflows.
+
+**Tech Stack:**
+
+`Python` `FastAPI` `React` `TypeScript` `MongoDB` `LangChain` `Gemini` `JWT` `Cloudinary`
+
+<div align="center">
+
+<a href="https://smartmail-ai-geql.onrender.com/">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit%20SmartMail-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 02. Custom LangGraph AI Chatbot
+
+<img src="https://img.shields.io/badge/Conversational%20AI-LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tool%20Calling-AI%20Agents-8B5CF6?style=for-the-badge" />
+
+</div>
+
+A stateful conversational AI chatbot built using LangGraph, integrating external tools and persistent conversation memory.
+
+**Key Features:**
+- Stateful conversational workflow using StateGraph.
+- LLM integration with Google Gemini.
+- Tool calling and conditional routing.
+- DuckDuckGo web search integration.
+- Custom calculator tool.
+- Stock information retrieval tool.
+- Persistent chat history using SQLite checkpointer.
+- Streamlit-based interactive interface.
+
+**Tech Stack:**
+
+`Python` `LangGraph` `LangChain` `Gemini` `Streamlit` `SQLite` `DuckDuckGo`
+
+---
+
+<div align="center">
+
+### 03. Growth India HRM & Workforce Management Platform
+
+<img src="https://img.shields.io/badge/Enterprise-Application-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HRM-Workforce%20Management-0F766E?style=for-the-badge" />
+
+</div>
+
+A business-oriented workforce management platform focused on employee and organizational workflows.
+
+**Technical Focus:**
+- Backend API development.
+- Database-driven application architecture.
+- Authentication and authorization.
+- Role-based access control.
+- Multi-tenant application design.
+
+**Tech Stack:**
+
+`React` `Python` `FastAPI` `MongoDB` `JWT` `RBAC`
+
+---
+
+<div align="center">
+
+### 04. Growth India Corporate Website
+
+<img src="https://img.shields.io/badge/Corporate-Website-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Frontend-Web%20Development-2563EB?style=for-the-badge" />
+
+</div>
+
+Corporate website development for Growth India, focused on presenting business services through a responsive and structured web experience.
+
+**Technical Focus:**
+- Responsive website development.
+- Frontend implementation.
+- Corporate service pages.
+- UI structure and user experience.
+- Website content organization.
+
+**Website:** https://growthindia.co/
+
+---
+
+## Startups & Community
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🥛 DairyWalla</h3>
+### DairyWalla
 
-<b>Founder & Product Builder</b>
+**Founder & Product Builder**
 
-<br/><br/>
+A digital platform focused on improving the ordering workflow between dairy distributors and shopkeepers.
 
-DairyWalla is a live digital platform built to solve the daily ordering problem faced by dairy distributors and shopkeepers.
+**Focus Areas:**
+- Digital product catalog.
+- Ordering workflows.
+- Distributor-oriented business processes.
+- Digital business operations.
 
-Many dairy distributors manage orders through WhatsApp messages, phone calls, and manual registers. This creates confusion, missed orders, wrong entries, and billing problems.
-
-DairyWalla aims to make this process more organized through a digital ordering workflow.
-
-<b>Current Status</b>
-
-* Live website available
-* Google search visibility for <code>dairywalla.in</code>
-* Android app launch on Google Play Store is in progress
-* Built as a real-world product, not just a college project
-
-<b>Core Features</b>
-
-* Digital product catalog
-* Order placement workflow
-* Distributor-side management
-* Shopkeeper/distributor focused workflow
-* Business process automation direction
-
-<br/>
+**Status:** Live website.
 
 <a href="https://dairywalla.in">
-<img src="https://img.shields.io/badge/Visit-DairyWalla.in-6d28d9?style=for-the-badge&logo=google-chrome&logoColor=white">
+<img src="https://img.shields.io/badge/Visit-DairyWalla-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🌐 NextGen Data Minds</h3>
+### NextGen Data Minds
 
-<b>Founder & Community Lead</b>
+**Founder & Community Lead**
 
-<br/><br/>
+A student-led technology community focused on AI, Machine Learning, Data Science, and practical technical development.
 
-NextGen Data Minds is a student-led AI, Machine Learning, Data Science, and technology community.
+**Community Highlights:**
+- 400+ members.
+- Project-based learning.
+- Hackathons and collaboration.
+- Career and interview preparation.
+- Technology and opportunity sharing.
 
-The goal is to help students move beyond theory and build practical skills through projects, hackathons, verified opportunities, mentorship, and collaboration.
-
-<b>Community Highlights</b>
-
-* 400+ members and growing
-* AI, ML, Data Science, and technology focused
-* Real-world project-based learning
-* Hackathon and challenge participation
-* Interview preparation and career guidance
-* Verified internship and job updates
-* GitHub, LinkedIn, and resume improvement
-* Long-term vision: local → national → global
-
-<b>Core Belief</b>
+**Core Belief:**
 
 Learn. Build. Collaborate. Grow.
 
-<br/>
+</td>
+</tr>
+</table>
 
-<a href="https://www.linkedin.com/in/aman-sharma-tech">
-<img src="https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+---
+
+## Achievements & Highlights
+
+<div align="center">
+
+| Achievement | Recognition |
+|:---|:---|
+| Rajasthan DigiFest × TiE Global Hackathon | Runner-Up |
+| Hackathon Prize | ₹25,000 — Team ML Creators |
+| Kaggle | 2X Expert — Notebook & Discussion |
+| Hackathon Participation | 8+ Hackathons |
+| Startup | Founder — DairyWalla |
+| Technology Community | Founder — NextGen Data Minds |
+| Community | 400+ Members |
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aman2626786&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman2626786&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=aman2626786&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=888888" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aman2626786&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## Current Focus
+
+- Building practical Generative AI applications.
+- Developing LLM-powered workflows.
+- Exploring LangChain and LangGraph architectures.
+- Improving RAG and retrieval-based application development.
+- Strengthening Machine Learning and NLP fundamentals.
+- Developing production-oriented full-stack applications.
+- Improving system design, API development, and deployment practices.
+
+---
+
+## Let's Connect
+
+I'm interested in collaborating on:
+
+- Generative AI and LLM applications.
+- AI Agents and intelligent automation.
+- Machine Learning projects.
+- Full-stack AI products.
+- Hackathons and startup initiatives.
+- Practical AI engineering opportunities.
+
+<div align="center">
+
+<a href="https://portfolio-aman-sharma.web.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" />
 </a>
 
-</td>
-</tr>
-</table>
+<a href="https://www.linkedin.com/in/aman-sharma-tech">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
----
+<a href="https://www.kaggle.com/aman2626786">
+<img src="https://img.shields.io/badge/Kaggle-Explore%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+</a>
 
-## 🚀 Featured Projects
+<a href="mailto:aman2626786@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-These are the projects that best represent my current technical direction, real-world problem solving ability, and practical learning in AI, Machine Learning, Data Science, Automation, and product building.
+<br/><br/>
 
-<div align="center">
+**Building Intelligent Solutions. Solving Real Problems. Shipping Products.**
 
-| Project                                                     | Domain                                 | Why It Matters                                                                                                                                                                                                | Tech / Skills                                     |
-| ----------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| 🚦 **AI Smart Traffic Control System using YOLO**           | Computer Vision, Smart City AI         | Real-time vehicle detection and traffic density analysis for intelligent traffic management. This project shows practical AI use in urban traffic and automation problems.                                    | Python, YOLO, Computer Vision, Object Detection   |
-| 🏥 **Smart Health Records & Emergency Response Management** | Healthcare AI, Emergency System        | A healthcare-focused system built around smart health records, emergency response, and digital health workflows. This shows my ability to work on socially impactful and hackathon-level real-world problems. | Python, ML, Healthcare Tech, Emergency Workflow   |
-| 👤 **Face Detection Model**                                 | Computer Vision, Attendance Automation | A face detection model focused on real-world integration use cases such as smart attendance, classroom monitoring, and identity verification workflows.                                                       | Python, OpenCV, Face Detection, Model Integration |
-| 🧠 **Spam Detection using Ollama**                          | GenAI, NLP, LLM Applications           | A spam detection project using local LLM/AI workflow direction. This project connects traditional NLP problems with modern GenAI-based implementation.                                                        | Python, Ollama, NLP, LLM Workflow                 |
-| 🗞️ **Fake News Detector**                                  | NLP, Machine Learning                  | Detects whether news content is real or fake using text classification. This project shows NLP preprocessing, feature extraction, and ML model building.                                                      | Python, Scikit-learn, NLP, Text Classification    |
-| 💬 **WhatsApp Chat Analyzer**                               | Data Analysis, Dashboarding            | Analyzes exported WhatsApp chats to generate insights, statistics, and visual reports. This is a practical analytics project with real user-level value.                                                      | Python, Pandas, Streamlit, Data Visualization     |
-| 🤖 **Healthcare Automation System using n8n**               | Workflow Automation, AI Integration    | A healthcare automation workflow using n8n, showing my ability to connect systems, automate processes, and build AI-assisted workflows.                                                                       | n8n, Automation, Webhooks, AI Workflow            |
-| 📊 **Data Science & Analytics Projects**                    | Data Science Practice                  | A collection of notebooks and projects covering EDA, preprocessing, visualization, and ML workflows. This reflects my continuous Data Science learning and practice.                                          | Python, Pandas, NumPy, ML, EDA                    |
-
-</div>
-
----
-
-## 📌 Recommended Repositories to Explore First
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚦 AI Smart Traffic Control System using YOLO
-
-A computer vision project for real-time vehicle detection and traffic density analysis. It represents my interest in applying AI to infrastructure and automation problems.
-
-**Shows:** Computer Vision, YOLO, object detection, real-time AI thinking.
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 Smart Health Records & Emergency Response
-
-A healthcare-focused project designed around digital health identity, emergency response, and smart medical record workflows.
-
-**Shows:** Healthcare AI, emergency workflow, product thinking, hackathon execution.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 👤 Face Detection Model
-
-A recent computer vision project focused on face detection and real-world integration possibilities such as smart attendance and identity-based systems.
-
-**Shows:** Face detection, computer vision, integration-ready thinking.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Spam Detection using Ollama
-
-A modern AI/NLP project exploring spam detection using Ollama and LLM-based workflows.
-
-**Shows:** NLP, GenAI experimentation, local LLM workflow.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🗞️ Fake News Detector
-
-A machine learning and NLP project that classifies news as real or fake using text preprocessing and ML models.
-
-**Shows:** NLP preprocessing, text classification, ML model training.
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 WhatsApp Chat Analyzer
-
-A practical data analysis project that converts exported chat data into meaningful statistics, visualizations, and behavioral insights.
-
-**Shows:** Data analysis, dashboarding, Streamlit, real-user data insights.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📌 Current Learning Focus
-
-I am currently working on improving my foundation and building stronger proof-based projects.
-
-### Data Science & ML
-
-* Revising ML concepts
-* Practicing EDA and data preprocessing
-* Improving model evaluation understanding
-* Building practical notebooks and projects
-* Strengthening Pandas, NumPy, Scikit-learn, and visualization
-
-### Generative AI
-
-* Learning Generative AI fundamentals
-* Covering LangChain concepts
-* Understanding RAG systems
-* Practicing LLM-based workflows
-* Planning to build GenAI + Data Science projects
-
-### Career Preparation
-
-* Improving GitHub portfolio
-* Practicing DSA
-* Updating resume and LinkedIn
-* Applying for AI/ML/Data Science internships
-* Building deployable projects with clear documentation
-
----
-
-## 🏆 Achievements & Highlights
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║  🥈 Runner-Up — Rajasthan DigiFest × TiE Global Hackathon           ║
-║  💰 ₹25,000 Cash Prize — Team ML Creators                           ║
-║  🧠 Kaggle 2X Expert — Notebook Expert + Discussion Expert          ║
-║  👨‍💻 8+ Hackathons — Team Lead, Builder & Rapid Prototyper           ║
-║  🥛 Founder — DairyWalla Live Product                               ║
-║  🌐 Founder — NextGen Data Minds, 400+ Member Tech Community        ║
-║  ⚡ AI-Assisted Product Builder — Websites, Apps & MVP Workflows     ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aman2626786&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman2626786&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=aman2626786&theme=tokyonight&hide_border=true&background=0D1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=888888" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aman2626786&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Current Goal
-
-<div align="center">
-
-> **My current goal is to become strong in Data Science and Generative AI by building real-world projects, improving my GitHub portfolio, and securing strong AI/ML/Data Science internship opportunities.**
-
-</div>
-
-```text
-📍 Current Roadmap
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  ✅ Machine Learning & Deep Learning — Revising
-  ✅ Data Science & EDA — Practicing
-  🔄 Generative AI — Learning
-  🔄 LangChain — Learning
-  🔄 RAG Systems — Understanding & Practicing
-  🔄 DSA — Ongoing Interview Preparation
-  🔄 DairyWalla — Live Product Development
-  🔄 NextGen Data Minds — Community Growth
-  🎯 AI/ML/Data Science Internship Opportunities — Target
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
----
-
-## 🤝 Let's Connect & Collaborate
-
-I am open to connecting with people interested in:
-
-* Data Science
-* Machine Learning
-* Generative AI
-* Student communities
-* Startup building
-* Hackathons
-* AI-assisted product development
-* Real-world project collaboration
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--aman--sharma.web.app-6d28d9?style=for-the-badge\&labelColor=111827)](https://portfolio-aman-sharma.web.app)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aman--sharma--tech-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=111827)](https://www.linkedin.com/in/aman-sharma-tech)
-[![Kaggle](https://img.shields.io/badge/Kaggle-aman2626786-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white\&labelColor=111827)](https://www.kaggle.com/aman2626786)
-[![GitHub](https://img.shields.io/badge/GitHub-aman2626786-ffffff?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=111827)](https://github.com/aman2626786)
-[![Email](https://img.shields.io/badge/Email-aman2626786@gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=111827)](mailto:aman2626786@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=Learn.%20Build.%20Collaborate.%20Grow.&fontSize=24&fontColor=a78bfa&fontAlignY=65&animation=fadeIn" />
-
-### ⭐ Building. Learning. Shipping. Improving.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer&animation=fadeIn" />
 
 </div>
